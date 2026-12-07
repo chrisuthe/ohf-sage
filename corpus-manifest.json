@@ -1,12 +1,12 @@
 {
-  "generated": "2026-11-16",
+  "generated": "2026-12-07",
   "repos": {
     "music-assistant/desktop-app": 9,
-    "music-assistant/frontend": 1384,
-    "music-assistant/mobile-app": 9,
-    "music-assistant/models": 181,
-    "music-assistant/server": 10819,
+    "music-assistant/frontend": 1451,
+    "music-assistant/mobile-app": 15,
+    "music-assistant/models": 190,
+    "music-assistant/server": 11663,
     "music-assistant/support": 4151
   },
-  "total": 16553
+  "total": 17479
 }
