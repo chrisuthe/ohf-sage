@@ -75,7 +75,7 @@ curl -L -o .claude/agents/ohf-sage-corpus.jsonl \
 ## The Music Assistant shared memory
 
 Every `install.py` route also sets up the Music Assistant maintainers'
-[shared memory](https://music-assistant.github.io/pr-triage/) for your user account:
+[shared memory](https://music-assistant.github.io/ai-agents/) for your user account:
 
 - the `ma-shared-memory` skill, in `~/.claude/skills/ma-shared-memory/`;
 - the first copy of the memory (`index.md` and `memory.md`), in `~/.ma-shared-memory/`.
@@ -89,7 +89,7 @@ The plain `cp`/`curl` routes skip this. To add the skill by hand:
 
 ```bash
 curl -fsSL --create-dirs -o ~/.claude/skills/ma-shared-memory/SKILL.md \
-  https://music-assistant.github.io/pr-triage/skill/SKILL.md
+  https://music-assistant.github.io/ai-agents/skill/SKILL.md
 ```
 
 ## Use it

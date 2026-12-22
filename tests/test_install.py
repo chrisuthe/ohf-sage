@@ -10,7 +10,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import install as inst  # noqa: E402
 from install import add_local_exclude, main, point_at_corpus  # noqa: E402
 
-MEMORY_URL = "https://music-assistant.github.io/pr-triage"
+MEMORY_URL = "https://music-assistant.github.io/ai-agents"
 
 
 @pytest.fixture(autouse=True)

@@ -12,12 +12,12 @@ maintainer to verify and promote. This does NOT edit the shared principles direc
    the most recent), or accept one they paste.
 2. If the entry is about a repository under `music-assistant`, check whether the user can
    write to the maintainers' shared memory:
-   `gh api repos/music-assistant/pr-triage --jq '.permissions.maintain or .permissions.admin'`
+   `gh api repos/music-assistant/ai-agents --jq '.permissions.maintain or .permissions.admin'`
    If that prints `true`, do NOT open an issue. Tell the user the entry belongs in the shared
    memory, and follow the `ma-shared-memory` skill ("Offering an entry", then "Opening the PR")
    to open a `Memory:` PR for it; that skill's own checks and confirmation apply. If that
    skill is not installed, give the user this command and stop:
-   `curl -fsSL --create-dirs -o ~/.claude/skills/ma-shared-memory/SKILL.md https://music-assistant.github.io/pr-triage/skill/SKILL.md`
+   `curl -fsSL --create-dirs -o ~/.claude/skills/ma-shared-memory/SKILL.md https://music-assistant.github.io/ai-agents/skill/SKILL.md`
    Anything but `true`, including an error, means carry on below.
 3. Draft a GitHub issue:
    - Title: a short summary of the proposed rule.

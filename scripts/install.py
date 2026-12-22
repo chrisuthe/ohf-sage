@@ -14,7 +14,7 @@ from pathlib import Path
 _RELEASE_REPO = "chrisuthe/ohf-sage"
 _RELEASE_ASSETS = ["ohf-sage.md", "ohf-sage-corpus.jsonl"]
 _CORPUS_REL_PATH = ".claude/agents/ohf-sage-corpus.jsonl"
-_SHARED_MEMORY_URL = "https://music-assistant.github.io/pr-triage"
+_SHARED_MEMORY_URL = "https://music-assistant.github.io/ai-agents"
 # Published path -> where it is saved under the home folder.
 _SHARED_MEMORY_FILES = {
     "skill/SKILL.md": ".claude/skills/ma-shared-memory/SKILL.md",
