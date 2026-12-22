@@ -52,7 +52,7 @@ violations (`MUST` / won't-support) from softer preference mismatches.
    ignore it. For each rule it lists whose scope names the repository in question (or `all`)
    and whose description bears on the question, Grep `~/.ma-shared-memory/memory.md` for the
    line `## rule: <name>`, read that section only, and apply it like a manual addition, citing
-   its citation link (or `https://music-assistant.github.io/pr-triage/<name>.md` when it has
+   its citation link (or `https://music-assistant.github.io/ai-agents/<name>.md` when it has
    none). For each area under "Areas with notes" that is in that repository and contains the
    files in question or lies inside their folder, Grep the same file for the line
    `## area: <repo>:<path>` and read that section only. Those notes are background on how the
